@@ -75,7 +75,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "eslint": "^10.15.0"
+    "eslint": "^10.16.0"
   },
   "overrides": {
     "browserslist": "4.24.0"
